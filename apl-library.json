@@ -1,0 +1,20 @@
+{
+  "name": "dedsec_decode",
+  "package": "dedsec-decode",
+  "version": "1.0.0",
+  "title": "مكتبة dedsec_decode — مكتبة dedsec_decoder للغة APL للغة APL",
+  "description": "مكتبة dedsec_decoder للغة APL. كلمات عربية للغة APL تلف حزمة dedsec_decoder.",
+  "entry": "dedsec_decode_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "dedsec-decode"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "dedsec_decode"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-dedsec_decode"
+}
